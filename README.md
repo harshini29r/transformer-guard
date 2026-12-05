@@ -36,4 +36,5 @@ This prototype uses a synthetically generated dataset for development and demons
 The model is experimental. Its outputs are based on synthetic labels and must not be treated as validated real-world failure predictions or maintenance instructions.
 
 ## Team
-Team Allied Force
+Team Elite Force
+
