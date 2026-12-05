@@ -37,4 +37,8 @@ The model is experimental. Its outputs are based on synthetic labels and must no
 
 ## Team
 Team Elite Force
+## 🚀 Live Demo
 
+Try Transformer Guard here:
+
+https://transformer-guard-k4abfwqg7upmdw68xwdqel.streamlit.app/
